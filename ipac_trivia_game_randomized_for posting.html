@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>IPAC Challenge by Bunzl C&amp;H</title>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<style>
+body { background: linear-gradient(to bottom right, #005EB8, #78BE20); color: white; font-family: Arial, sans-serif; padding: 10px; }
+.container {{ max-width: 100%; margin: auto; background-color: rgba(0,0,0,0.5); padding: 10px; border-radius: 10px; }}
+h1 { text-align: center; font-size: 1.5em; }
+.question { margin-bottom: 20px; font-size: 1em; }
+.options label { display: block; margin: 5px 0; font-size: 1em; }
+.nav-buttons { text-align: center; margin-top: 20px; }
+.nav-buttons button { margin: 5px; padding: 10px; background-color: #78BE20; border: none; color: white; cursor: pointer; border-radius: 5px; font-size: 1em; width: 100%; }
+.progress-bar {{ width: 100%; background-color: #ddd; border-radius: 5px; overflow: hidden; margin-bottom: 20px; height: 20px; }}
+.progress-fill { height: 100%; background-color: #005EB8; width: 0%; transition: width 0.5s; }
+@media (max-width: 600px) { h1 { font-size: 1.2em; } .question, .options label, .nav-buttons button { font-size: 0.9em; } }
+</style>
+<script>
+let currentPage = 0;
+function showPage(page) {
+  currentPage = page;
+  for (let p = 0; p < 5; p++) {
+    let el = document.getElementById(`page${p}`);
+    if (el) el.style.display = (p === page) ? 'block' : 'none';
+  }
+  let progress = ((page + 1) / 5) * 100;
+  document.getElementById('progress').style.width = progress + '%';
+}
+function nextPage() {
+  if (currentPage < 4) showPage(currentPage + 1);
+}
+</script>
+</head>
+<body onload='showPage(0)'>
+<div class='container'>
+<h1>IPAC Challenge by Bunzl C&amp;H</h1>
+<div class='progress-bar'><div id='progress' class='progress-fill'></div></div>
+<div id='page0' style='display:none'>
+<div class='question'><strong>Q1:</strong> What is the correct statement about: Where hoppers  are still in use, the spray wand sh...
+<div class='options'>
+<label><input type='radio' name='q0_0' value='Where hoppers  are still in use, the spray wand sh all be disconnected  to ensure it is not used'> Where hoppers  are still in use, the spray wand sh all be disconnected  to ensure it is not used</label>
+<label><input type='radio' name='q0_0' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q0_0' value='Incorrect option B'> Incorrect option B</label>
+<label><input type='radio' name='q0_0' value='Incorrect option A'> Incorrect option A</label>
+</div></div>
+<div class='question'><strong>Q2:</strong> True or False: Best practices for prevention, surveillance and infection control 
+management of novel respiratory infections in all health care s ettings
+<div class='options'>
+<label><input type='radio' name='q0_1' value='True'> True</label>
+<label><input type='radio' name='q0_1' value='False'> False</label>
+</div></div>
+<div class='question'><strong>Q3:</strong> What is the correct statement about: COVID -19: Long -Term Care Home Surveillance Testi...
+<div class='options'>
+<label><input type='radio' name='q0_2' value='Incorrect option A'> Incorrect option A</label>
+<label><input type='radio' name='q0_2' value='Incorrect option B'> Incorrect option B</label>
+<label><input type='radio' name='q0_2' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q0_2' value='COVID -19: Long -Term Care Home Surveillance Testing and Access to 
+Homes'> COVID -19: Long -Term Care Home Surveillance Testing and Access to 
+Homes</label>
+</div></div>
+<div class='question'><strong>Q4:</strong> True or False: ca/en/pro/programs/publichealth/oph_standards/docs/protocols_guidelines
+/Inst_Fac_Outbreak_P rotocol_2018_en
+<div class='options'>
+<label><input type='radio' name='q0_3' value='True'> True</label>
+<label><input type='radio' name='q0_3' value='False'> False</label>
+</div></div>
+<div class='question'><strong>Q5:</strong> What is the correct statement about: 1  
+ 
+ 
+Infection Prevention and Control (IPAC) 
+S...
+<div class='options'>
+<label><input type='radio' name='q0_4' value='1  
+ 
+ 
+Infection Prevention and Control (IPAC) 
+Standard for Long -Term Care Homes  
+ 
+April 2022  
+Revised September 2023  
+ 
+ 
+ 
+  
+
+ 
+2 Introduction:  
+Comprehensive evidence -based Infection Prevention and Control (IPAC) practices are critical to the 
+safety of residents, staff, caregivers and others in Ontario’s long -term care homes'> 1  
+ 
+ 
+Infection Prevention and Control (IPAC) 
+Standard for Long -Term Care Homes  
+ 
+April 2022  
+Revised September 2023  
+ 
+ 
+ 
+  
+
+ 
+2 Introduction:  
+Comprehensive evidence -based Infection Prevention and Control (IPAC) practices are critical to the 
+safety of residents, staff, caregivers and others in Ontario’s long -term care homes</label>
+<label><input type='radio' name='q0_4' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q0_4' value='Incorrect option A'> Incorrect option A</label>
+<label><input type='radio' name='q0_4' value='Incorrect option B'> Incorrect option B</label>
+</div></div>
+<div class='nav-buttons'><button onclick='nextPage()'>Next</button></div>
+</div>
+<div id='page1' style='display:none'>
+<div class='question'><strong>Q6:</strong> What is the correct statement about: (3)  The licensee shall ensure that the infection ...
+<div class='options'>
+<label><input type='radio' name='q1_0' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q1_0' value='(3)  The licensee shall ensure that the infection prevention and control program and what is 
+provided for under that program, including the matters required under subsection (2), comply with any 
+standards and requirements, including required outcomes and accountability measures, provide d for in 
+the regulations'> (3)  The licensee shall ensure that the infection prevention and control program and what is 
+provided for under that program, including the matters required under subsection (2), comply with any 
+standards and requirements, including required outcomes and accountability measures, provide d for in 
+the regulations</label>
+<label><input type='radio' name='q1_0' value='Incorrect option A'> Incorrect option A</label>
+<label><input type='radio' name='q1_0' value='Incorrect option B'> Incorrect option B</label>
+</div></div>
+<div class='question'><strong>Q7:</strong> What is the correct statement about: 2 The licensee shall ensure at minimum, that the f...
+<div class='options'>
+<label><input type='radio' name='q1_1' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q1_1' value='Incorrect option A'> Incorrect option A</label>
+<label><input type='radio' name='q1_1' value='Incorrect option B'> Incorrect option B</label>
+<label><input type='radio' name='q1_1' value='2 The licensee shall ensure at minimum, that the following activities are carried out in the quality 
+management program:  
+a) Establishment of goals a nd key quality indicators (both process and outcome -related) for the 
+IPAC program in the home;  
+b) Training and education for staff related to quality indicators and needed improvements for 
+IPAC in the home;  
+c) Reporting on quality indicators and metrics for IPAC  in the home; and  
+d) Engagement with the Quality Committee, the interdisciplinary IPAC team and family and 
+resident councils related to IPAC in the home'> 2 The licensee shall ensure at minimum, that the following activities are carried out in the quality 
+management program:  
+a) Establishment of goals a nd key quality indicators (both process and outcome -related) for the 
+IPAC program in the home;  
+b) Training and education for staff related to quality indicators and needed improvements for 
+IPAC in the home;  
+c) Reporting on quality indicators and metrics for IPAC  in the home; and  
+d) Engagement with the Quality Committee, the interdisciplinary IPAC team and family and 
+resident councils related to IPAC in the home</label>
+</div></div>
+<div class='question'><strong>Q8:</strong> True or False: 102 Infection prevention and control program  
+ 
+(1) Every licensee of a long -term care home shall ensure that the infection prevention and control 
+program required under subsection 23 (1) of the Act complies with the requirements of this 
+section
+<div class='options'>
+<label><input type='radio' name='q1_2' value='True'> True</label>
+<label><input type='radio' name='q1_2' value='False'> False</label>
+</div></div>
+<div class='question'><strong>Q9:</strong> True or False: Protocols must address the need for additional screening of 
+residents where they may be a t risk of infection from a staff person
+<div class='options'>
+<label><input type='radio' name='q1_3' value='True'> True</label>
+<label><input type='radio' name='q1_3' value='False'> False</label>
+</div></div>
+<div class='question'><strong>Q10:</strong> What is the correct statement about: Infection Prevention and Control (IPAC) Program  
+...
+<div class='options'>
+<label><input type='radio' name='q1_4' value='Incorrect option B'> Incorrect option B</label>
+<label><input type='radio' name='q1_4' value='Infection Prevention and Control (IPAC) Program  
+Act/Regulation: The Act  requires every licensee of a long -term care home to ensure that there is an 
+IPAC program for the home (s'> Infection Prevention and Control (IPAC) Program  
+Act/Regulation: The Act  requires every licensee of a long -term care home to ensure that there is an 
+IPAC program for the home (s</label>
+<label><input type='radio' name='q1_4' value='Incorrect option A'> Incorrect option A</label>
+<label><input type='radio' name='q1_4' value='Incorrect option C'> Incorrect option C</label>
+</div></div>
+<div class='nav-buttons'><button onclick='nextPage()'>Next</button></div>
+</div>
+<div id='page2' style='display:none'>
+<div class='question'><strong>Q11:</strong> True or False: 5 The licensee shall ensure that individuals have access to fit -testing where fit -testing is required for 
+specific equipment
+<div class='options'>
+<label><input type='radio' name='q2_0' value='True'> True</label>
+<label><input type='radio' name='q2_0' value='False'> False</label>
+</div></div>
+<div class='question'><strong>Q12:</strong> What is the correct statement about: As required by the Regulation, the licensee shall ...
+<div class='options'>
+<label><input type='radio' name='q2_1' value='Incorrect option B'> Incorrect option B</label>
+<label><input type='radio' name='q2_1' value='As required by the Regulation, the licensee shall ensure that the IPAC Lead works regularly in that 
+position on site at the home for at least the following minimum hours :  
+- For homes with a licensed bed capacity of 69 beds or fewer (smaller homes), at least  17'> As required by the Regulation, the licensee shall ensure that the IPAC Lead works regularly in that 
+position on site at the home for at least the following minimum hours :  
+- For homes with a licensed bed capacity of 69 beds or fewer (smaller homes), at least  17</label>
+<label><input type='radio' name='q2_1' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q2_1' value='Incorrect option A'> Incorrect option A</label>
+</div></div>
+<div class='question'><strong>Q13:</strong> What is the correct statement about: 12 The licensee shall ensure that  when determinin...
+<div class='options'>
+<label><input type='radio' name='q2_2' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q2_2' value='Incorrect option A'> Incorrect option A</label>
+<label><input type='radio' name='q2_2' value='Incorrect option B'> Incorrect option B</label>
+<label><input type='radio' name='q2_2' value='12 The licensee shall ensure that  when determining whether to apply the Precautionary Principle, 
+they consider recommendations including those of a provincial scientific table, and the Chief Medical 
+Officer of Health  appointed under the Health Protection and Promotion Act , where available'> 12 The licensee shall ensure that  when determining whether to apply the Precautionary Principle, 
+they consider recommendations including those of a provincial scientific table, and the Chief Medical 
+Officer of Health  appointed under the Health Protection and Promotion Act , where available</label>
+</div></div>
+<div class='question'><strong>Q14:</strong> What is the correct statement about: (2) The licensee shall implement,  
+(a) any survei...
+<div class='options'>
+<label><input type='radio' name='q2_3' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q2_3' value='Incorrect option A'> Incorrect option A</label>
+<label><input type='radio' name='q2_3' value='(2) The licensee shall implement,  
+(a) any surveillance protocols issued by the Director for a particular communicable disease or 
+disease of public health significance ; and  
+(b) any standard or protocol issued by the Director with respect to infection prevention and 
+control'> (2) The licensee shall implement,  
+(a) any surveillance protocols issued by the Director for a particular communicable disease or 
+disease of public health significance ; and  
+(b) any standard or protocol issued by the Director with respect to infection prevention and 
+control</label>
+<label><input type='radio' name='q2_3' value='Incorrect option B'> Incorrect option B</label>
+</div></div>
+<div class='question'><strong>Q15:</strong> What is the correct statement about: In the event of a conflict between this 
+Standard ...
+<div class='options'>
+<label><input type='radio' name='q2_4' value='In the event of a conflict between this 
+Standard and another requirement under the Act, the Regulation or any other applicable law, the 
+requirement in the Act, the Regulation, or other appli cable law prevails'> In the event of a conflict between this 
+Standard and another requirement under the Act, the Regulation or any other applicable law, the 
+requirement in the Act, the Regulation, or other appli cable law prevails</label>
+<label><input type='radio' name='q2_4' value='Incorrect option B'> Incorrect option B</label>
+<label><input type='radio' name='q2_4' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q2_4' value='Incorrect option A'> Incorrect option A</label>
+</div></div>
+<div class='nav-buttons'><button onclick='nextPage()'>Next</button></div>
+</div>
+<div id='page3' style='display:none'>
+<div class='question'><strong>Q16:</strong> True or False: 1 of the Standard ; 
+c) Assistance to residents to pe rform hand hygiene before meals  and snacks ; and  
+d) Engaging with Resident  Council  and Family Council regarding implementation of the hand 
+hygiene program
+<div class='options'>
+<label><input type='radio' name='q3_0' value='True'> True</label>
+<label><input type='radio' name='q3_0' value='False'> False</label>
+</div></div>
+<div class='question'><strong>Q17:</strong> What is the correct statement about: 6 Responsibilities of the IPAC Lead  
+Act/Regulati...
+<div class='options'>
+<label><input type='radio' name='q3_1' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q3_1' value='6 Responsibilities of the IPAC Lead  
+Act/Regulation:  As detailed in section 102(7) of the Regulation, every licensee shall ensure that the IPAC 
+Lead carries out the following responsibilities as well as those also required under this Standard, as 
+described below:   
+1'> 6 Responsibilities of the IPAC Lead  
+Act/Regulation:  As detailed in section 102(7) of the Regulation, every licensee shall ensure that the IPAC 
+Lead carries out the following responsibilities as well as those also required under this Standard, as 
+described below:   
+1</label>
+<label><input type='radio' name='q3_1' value='Incorrect option B'> Incorrect option B</label>
+<label><input type='radio' name='q3_1' value='Incorrect option A'> Incorrect option A</label>
+</div></div>
+<div class='question'><strong>Q18:</strong> What is the correct statement about: 4 The licensee shall ensure that the policies and ...
+<div class='options'>
+<label><input type='radio' name='q3_2' value='Incorrect option B'> Incorrect option B</label>
+<label><input type='radio' name='q3_2' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q3_2' value='4 The licensee shall ensure that the policies and procedures for the IPAC program also address:  
+a) Safe administration and handling of medications, including safe handling of needles and 
+other sharps (related to IPAC practices specifically);  
+b) Reprocessing of medical equipment both offsite and onsite'> 4 The licensee shall ensure that the policies and procedures for the IPAC program also address:  
+a) Safe administration and handling of medications, including safe handling of needles and 
+other sharps (related to IPAC practices specifically);  
+b) Reprocessing of medical equipment both offsite and onsite</label>
+<label><input type='radio' name='q3_2' value='Incorrect option A'> Incorrect option A</label>
+</div></div>
+<div class='question'><strong>Q19:</strong> True or False: pdf?la=en  
+Public Health Ontario
+<div class='options'>
+<label><input type='radio' name='q3_3' value='True'> True</label>
+<label><input type='radio' name='q3_3' value='False'> False</label>
+</div></div>
+<div class='question'><strong>Q20:</strong> What is the correct statement about: Food handling  
+o) Program audit activities; and  ...
+<div class='options'>
+<label><input type='radio' name='q3_4' value='Food handling  
+o) Program audit activities; and  
+p) Program evaluation and quality improvement'> Food handling  
+o) Program audit activities; and  
+p) Program evaluation and quality improvement</label>
+<label><input type='radio' name='q3_4' value='Incorrect option B'> Incorrect option B</label>
+<label><input type='radio' name='q3_4' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q3_4' value='Incorrect option A'> Incorrect option A</label>
+</div></div>
+<div class='nav-buttons'><button onclick='nextPage()'>Next</button></div>
+</div>
+<div id='page4' style='display:none'>
+<div class='question'><strong>Q21:</strong> What is the correct statement about: This may also include offering additional 
+immuniz...
+<div class='options'>
+<label><input type='radio' name='q4_0' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q4_0' value='This may also include offering additional 
+immunizations as recommended per the provincial immuniza tion schedule(s) and  by the local board 
+of health'> This may also include offering additional 
+immunizations as recommended per the provincial immuniza tion schedule(s) and  by the local board 
+of health</label>
+<label><input type='radio' name='q4_0' value='Incorrect option B'> Incorrect option B</label>
+<label><input type='radio' name='q4_0' value='Incorrect option A'> Incorrect option A</label>
+</div></div>
+<div class='question'><strong>Q22:</strong> What is the correct statement about: ca/en/pro/programs/publichealth/oph_standards/docs...
+<div class='options'>
+<label><input type='radio' name='q4_1' value='ca/en/pro/programs/publichealth/oph_standards/docs/protocols_guidelines
+/Inst_Fac_Outbreak_P rotocol_2018_en'> ca/en/pro/programs/publichealth/oph_standards/docs/protocols_guidelines
+/Inst_Fac_Outbreak_P rotocol_2018_en</label>
+<label><input type='radio' name='q4_1' value='Incorrect option A'> Incorrect option A</label>
+<label><input type='radio' name='q4_1' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q4_1' value='Incorrect option B'> Incorrect option B</label>
+</div></div>
+<div class='question'><strong>Q23:</strong> What is the correct statement about: Communicable disease surveillance and response sys...
+<div class='options'>
+<label><input type='radio' name='q4_2' value='Incorrect option B'> Incorrect option B</label>
+<label><input type='radio' name='q4_2' value='Communicable disease surveillance and response systems'> Communicable disease surveillance and response systems</label>
+<label><input type='radio' name='q4_2' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q4_2' value='Incorrect option A'> Incorrect option A</label>
+</div></div>
+<div class='question'><strong>Q24:</strong> What is the correct statement about: 1 of the Standard ; 
+c) Assistance to residents to...
+<div class='options'>
+<label><input type='radio' name='q4_3' value='Incorrect option A'> Incorrect option A</label>
+<label><input type='radio' name='q4_3' value='Incorrect option B'> Incorrect option B</label>
+<label><input type='radio' name='q4_3' value='Incorrect option C'> Incorrect option C</label>
+<label><input type='radio' name='q4_3' value='1 of the Standard ; 
+c) Assistance to residents to pe rform hand hygiene before meals  and snacks ; and  
+d) Engaging with Resident  Council  and Family Council regarding implementation of the hand 
+hygiene program'> 1 of the Standard ; 
+c) Assistance to residents to pe rform hand hygiene before meals  and snacks ; and  
+d) Engaging with Resident  Council  and Family Council regarding implementation of the hand 
+hygiene program</label>
+</div></div>
+<div class='question'><strong>Q25:</strong> What is the correct statement about: A system to monitor the compliance of staff with I...
+<div class='options'>
+<label><input type='radio' name='q4_4' value='A system to monitor the compliance of staff with IPAC program policies and 
+procedures, as well as processes for correcting and improving identified gaps;  
+ii'> A system to monitor the compliance of staff with IPAC program policies and 
+procedures, as well as processes for correcting and improving identified gaps;  
+ii</label>
+<label><input type='radio' name='q4_4' value='Incorrect option B'> Incorrect option B</label>
+<label><input type='radio' name='q4_4' value='Incorrect option A'> Incorrect option A</label>
+<label><input type='radio' name='q4_4' value='Incorrect option C'> Incorrect option C</label>
+</div></div>
+<div class='nav-buttons'><button onclick='nextPage()'>Next</button></div>
+</div>
+</div>
+</body>
+</html>
